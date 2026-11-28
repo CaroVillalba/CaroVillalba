@@ -19,6 +19,7 @@ Me apasiona construir aplicaciones de punta a punta: desde la API y la base de d
 
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+![Insomnia](https://img.shields.io/badge/Insomnia-%234000BF.svg?style=for-the-badge&logo=insomnia&logoColor=white)
 
 **Bases de datos:**
 
@@ -46,5 +47,5 @@ Me apasiona construir aplicaciones de punta a punta: desde la API y la base de d
 
 ### 📫 ¿Cómo contactarme?
 
-* **LinkedIn:** [linkedin.com/in/carolina-villalba](https://www.linkedin.com/in/carolina-villalba/)
-* **Email:** [carovillalba012@gmail.com](mailto:carovillalba012@gmail.com)
+- **LinkedIn:** [linkedin.com/in/carolina-villalba](https://www.linkedin.com/in/carolina-villalba/)
+- **Email:** [carovillalba012@gmail.com](mailto:carovillalba012@gmail.com)
